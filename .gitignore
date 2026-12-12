@@ -1,0 +1,15 @@
+node_modules/
+.next/
+venv/
+.venv/
+__pycache__/
+*.pyc
+.env
+.env.*
+*.db
+*.sqlite3
+*.log
+*.zip
+uploads/
+dist/
+build/
